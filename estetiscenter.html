@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Estetis Center | Podologia, Estética e Ozonioterapia</title>
+
+  <meta name="description" content="Estetis Center – Clínica de podologia, estética integrativa e ozonioterapia com atendimento humanizado.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Estetis Center">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --verde: #2e7d32;
+      --verde-claro: #e8f5e9;
+      --cinza: #444;
+      --cinza-claro: #f7f7f7;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body { color: var(--cinza); background: #fff; line-height: 1.6; }
+
+    header {
+      background: var(--verde);
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .menu-toggle { display:none; background:none; border:none; color:#fff; font-size:26px; }
+
+    @media(max-width:768px){
+      .menu-toggle{display:block;}
+      nav{display:none; position:absolute; top:70px; right:0; background:var(--verde); width:100%; flex-direction:column; padding:20px;}
+      nav.active{display:flex;}
+      nav a{margin:10px 0;}
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--verde-claro), #ffffff);
+      padding: 100px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero h2 { font-size: 42px; color: var(--verde); }
+    .hero p { margin: 20px 0; font-size: 17px; }
+
+    .hero-box {
+      background:#fff;
+      padding:30px;
+      border-radius:12px;
+      box-shadow:0 10px 30px rgba(0,0,0,.1);
+    }
+
+    .btn {
+      display:inline-block;
+      background:var(--verde);
+      color:#fff;
+      padding:14px 26px;
+      border-radius:8px;
+      text-decoration:none;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    section { padding:80px 40px; }
+
+    h3 { text-align:center; font-size:32px; margin-bottom:50px; color:var(--verde); }
+
+    /* DIFERENCIAIS */
+    .features {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:30px;
+      text-align:center;
+    }
+
+    .feature {
+      background:#fff;
+      padding:30px;
+      border-radius:12px;
+      box-shadow:0 5px 20px rgba(0,0,0,.08);
+    }
+
+    /* SERVIÇOS */
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;
+    }
+
+    .card {
+      background:#fff;
+      padding:30px;
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,.08);
+      opacity:0;
+      transform:translateY(40px);
+    }
+
+    .card a { display:inline-block; margin-top:15px; color:var(--verde); font-weight:500; text-decoration:none; }
+
+    /* PROVA SOCIAL */
+    .social-proof {
+      background: var(--cinza-claro);
+      text-align:center;
+      padding:60px 40px;
+    }
+
+    .social-proof a {
+      display:inline-block;
+      margin:10px;
+      padding:14px 22px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    .google { background:#fbbc05; color:#000; }
+    .insta { background:#25d366; color:#fff; }
+
+    footer {
+      background:#1b1b1b;
+      color:#ccc;
+      text-align:center;
+      padding:40px;
+    }
+
+    .whatsapp {
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      background:#25d366;
+      color:#fff;
+      padding:14px 18px;
+      border-radius:50px;
+      text-decoration:none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Estetis Center</h1>
+  <button class="menu-toggle">☰</button>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Cuidado integral com acolhimento e tecnologia</h2>
+    <p>Tratamentos personalizados em podologia, estética integrativa e ozonioterapia.</p>
+    <a href="https://wa.me/5531992358064" class="btn">Agendar pelo WhatsApp</a>
+  </div>
+
+  <div class="hero-box">
+    <p>✨ Atendimento humanizado</p>
+    <p>🌿 Terapias integrativas</p>
+    <p>🔬 Tecnologia e segurança</p>
+  </div>
+</section>
+
+<section>
+  <h3>Por que escolher a Estetis Center?</h3>
+  <div class="features">
+    <div class="feature">Atendimento individualizado</div>
+    <div class="feature">Ambiente acolhedor</div>
+    <div class="feature">Protocolos integrativos</div>
+    <div class="feature">Resultados reais</div>
+  </div>
+</section>
+
+<section id="servicos">
+  <h3>Nossos Serviços</h3>
+  <div class="cards">
+    <div class="card"><h4>Podologia</h4><p>Saúde e prevenção dos pés.</p><a href="#">Saiba mais →</a></div>
+    <div class="card"><h4>Estética Integrativa</h4><p>Cuidado facial e corporal.</p><a href="#">Saiba mais →</a></div>
+    <div class="card"><h4>Ozonioterapia</h4><p>Tratamento complementar.</p><a href="#">Saiba mais →</a></div>
+  </div>
+</section>
+
+<section class="social-proof">
+  <h3>O que dizem sobre nós</h3>
+  <a href="https://share.google/PFaFdo1rK3yUnv4ep" target="_blank" class="google">⭐ Avaliações no Google</a>
+  <a href="https://www.instagram.com/estetiscenter/" target="_blank" class="insta">📸 @estetiscenter</a>
+</section>
+
+<footer>
+  <p>© 2026 Estetis Center</p>
+</footer>
+
+<a href="https://wa.me/5531992358064" class="whatsapp">WhatsApp</a>
+
+<script>
+  const cards = document.querySelectorAll('.card');
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.style.opacity=1;
+        e.target.style.transform='translateY(0)';
+      }
+    })
+  },{threshold:.2});
+  cards.forEach(c=>obs.observe(c));
+</script>
+
+</body>
+</html>
